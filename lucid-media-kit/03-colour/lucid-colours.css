@@ -1,0 +1,20 @@
+/* Lucid Computing: colours. Night and paper are the grounds; cobalt is the one colour. */
+:root {
+  --lucid-night: #07080c;       /* The dark ground. Looking into the box. */
+  --lucid-paper: #f3f4f0;       /* The light ground. Reading the record. */
+  --lucid-white: #ffffff;       /* Panels on paper. */
+  --lucid-cobalt: #1b3bff;      /* The one colour: the one action, a live state, the cobalt band. */
+  --lucid-periwinkle: #93a5ff;  /* Cobalt as light on night: the pass of a wave, a live mark. */
+  --lucid-mist: #686e88;        /* Labels on paper. */
+  --lucid-mist-night: #8a8d97;  /* Labels on night. */
+  --lucid-peach: #ffd3a8;       /* The warm seam at the end of the dawn. Only inside the dawn, never alone. */
+
+  /* the dawn: only ever light on the solid mark, top to bottom, on night */
+  --lucid-dawn-1: #0a1fa8;
+  --lucid-dawn-2: #1b3bff;
+  --lucid-dawn-3: #3f6ef5;
+  --lucid-dawn-4: #a9c4ff;
+  --lucid-dawn-5: #f1e6e0;
+  --lucid-dawn-6: #ffd3a8;
+  --lucid-dawn: linear-gradient(180deg, #0a1fa8 0%, #1b3bff 30%, #3f6ef5 56%, #a9c4ff 78%, #f1e6e0 92%, #ffd3a8 100%);
+}

@@ -1,0 +1,192 @@
+{
+  "name": "Lucid Computing",
+  "colours": [
+    {
+      "name": "Night",
+      "key": "night",
+      "hex": "#07080C",
+      "rgb": [
+        7,
+        8,
+        12
+      ],
+      "hsl": [
+        228,
+        26,
+        4
+      ],
+      "role": "The dark ground. Looking into the box."
+    },
+    {
+      "name": "Paper",
+      "key": "paper",
+      "hex": "#F3F4F0",
+      "rgb": [
+        243,
+        244,
+        240
+      ],
+      "hsl": [
+        75,
+        15,
+        95
+      ],
+      "role": "The light ground. Reading the record."
+    },
+    {
+      "name": "White",
+      "key": "white",
+      "hex": "#FFFFFF",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "hsl": [
+        0,
+        0,
+        100
+      ],
+      "role": "Panels on paper."
+    },
+    {
+      "name": "Cobalt",
+      "key": "cobalt",
+      "hex": "#1B3BFF",
+      "rgb": [
+        27,
+        59,
+        255
+      ],
+      "hsl": [
+        232,
+        100,
+        55
+      ],
+      "role": "The one colour: the one action, a live state, the cobalt band."
+    },
+    {
+      "name": "Periwinkle",
+      "key": "periwinkle",
+      "hex": "#93A5FF",
+      "rgb": [
+        147,
+        165,
+        255
+      ],
+      "hsl": [
+        230,
+        100,
+        79
+      ],
+      "role": "Cobalt as light on night: the pass of a wave, a live mark."
+    },
+    {
+      "name": "Mist",
+      "key": "mist",
+      "hex": "#686E88",
+      "rgb": [
+        104,
+        110,
+        136
+      ],
+      "hsl": [
+        229,
+        13,
+        47
+      ],
+      "role": "Labels on paper."
+    },
+    {
+      "name": "Mist night",
+      "key": "mist-night",
+      "hex": "#8A8D97",
+      "rgb": [
+        138,
+        141,
+        151
+      ],
+      "hsl": [
+        226,
+        6,
+        57
+      ],
+      "role": "Labels on night."
+    },
+    {
+      "name": "Peach",
+      "key": "peach",
+      "hex": "#FFD3A8",
+      "rgb": [
+        255,
+        211,
+        168
+      ],
+      "hsl": [
+        30,
+        100,
+        83
+      ],
+      "role": "The warm seam at the end of the dawn. Only inside the dawn, never alone."
+    }
+  ],
+  "dawn": {
+    "note": "Only ever light on the solid mark, from top to bottom, on night. Never a background, never on type.",
+    "stops": [
+      {
+        "at": 0,
+        "hex": "#0A1FA8",
+        "rgb": [
+          10,
+          31,
+          168
+        ]
+      },
+      {
+        "at": 0.3,
+        "hex": "#1B3BFF",
+        "rgb": [
+          27,
+          59,
+          255
+        ]
+      },
+      {
+        "at": 0.56,
+        "hex": "#3F6EF5",
+        "rgb": [
+          63,
+          110,
+          245
+        ]
+      },
+      {
+        "at": 0.78,
+        "hex": "#A9C4FF",
+        "rgb": [
+          169,
+          196,
+          255
+        ]
+      },
+      {
+        "at": 0.92,
+        "hex": "#F1E6E0",
+        "rgb": [
+          241,
+          230,
+          224
+        ]
+      },
+      {
+        "at": 1,
+        "hex": "#FFD3A8",
+        "rgb": [
+          255,
+          211,
+          168
+        ]
+      }
+    ]
+  }
+}
