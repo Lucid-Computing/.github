@@ -6,7 +6,7 @@
   <a href="https://lucidcomputing.ai"><img alt="lucidcomputing.ai" src="https://img.shields.io/badge/lucidcomputing.ai-07080C?style=for-the-badge"></a>
   <a href="https://lucidcomputing.substack.com"><img alt="Lucid Labs" src="https://img.shields.io/badge/research-Lucid%20Labs-1B3BFF?style=for-the-badge&labelColor=07080C"></a>
   <a href="https://www.inferenceproofs.ai"><img alt="Inference Proofs" src="https://img.shields.io/badge/benchmark-Inference%20Proofs-1B3BFF?style=for-the-badge&labelColor=07080C"></a>
-  <a href="https://verifiable.studio"><img alt="Verifiable Studio" src="https://img.shields.io/badge/cluster-Verifiable%20Studio-1B3BFF?style=for-the-badge&labelColor=07080C"></a>
+  <a href="https://lucidcomputing.ai/studio"><img alt="Verifiable Studio" src="https://img.shields.io/badge/cluster-Verifiable%20Studio-1B3BFF?style=for-the-badge&labelColor=07080C"></a>
   <a href="https://lucidcomputing.ai/careers"><img alt="Careers" src="https://img.shields.io/badge/careers-hiring-1B3BFF?style=for-the-badge&labelColor=07080C"></a>
 </p>
 
@@ -81,11 +81,11 @@ Red teams, cluster operators and relying parties can [join the red-team programm
 
 ## Verifiable Studio: a cluster for verification research
 
-Most questions in AI verification sit below the operating system, and no cloud gives you physical access to its GPUs. [Verifiable Studio](https://verifiable.studio) does: a multi-silicon cluster in the Bay Area (NVIDIA Hopper, Blackwell and Ampere, AMD Instinct MI355X), on bare metal or inside confidential computing, with optical fiber taps, side-channel probes, software-defined radios and network analyzers on site.
+Most questions in AI verification sit below the operating system, and no cloud gives you physical access to its GPUs. [Verifiable Studio](https://lucidcomputing.ai/studio) does: a multi-silicon cluster in the Bay Area (NVIDIA Hopper, Blackwell and Ampere, AMD Instinct MI355X), on bare metal or inside confidential computing, with optical fiber taps, side-channel probes, software-defined radios and network analyzers on site.
 
 - **Full-stack access**, from workload behaviour through enclaves, fabric and firmware down to custom logic in the data path.
 - **Slurm over SSH**, shared storage, and engineers who will design and run the measurement with you.
-- **Free for qualifying researchers** through the Verifiable Compute Foundation's [Research Access Program](https://verifiable.studio/research-access.html).
+- **Free for qualifying researchers** through the Verifiable Compute Foundation's [Research Access Program](https://lucidcomputing.ai/studio).
 - **Open office hours** every Tuesday, 10 to 11 AM Pacific. No sign-up, bring a half-formed experiment.
 
 ## An open field: the AI Verification Observatory
@@ -105,7 +105,7 @@ Code is Apache-2.0; specifications, data and results are CC BY 4.0.
 
 ## Work with us
 
-- **Verification researchers:** run your experiment on [Verifiable Studio](https://verifiable.studio), or bring it to the [Observatory](https://github.com/ai-verification-observatory/knowledge-base/issues).
+- **Verification researchers:** run your experiment on [Verifiable Studio](https://lucidcomputing.ai/studio), or bring it to the [Observatory](https://github.com/ai-verification-observatory/knowledge-base/issues).
 - **Prover teams:** get a live row on [Inference Proofs](https://github.com/ai-verification-observatory/inference-proofs/blob/main/systems/README.md).
 - **Security researchers and red teams:** attack our mechanisms through the [red-team programme](https://lucidcomputing.ai/research/red-teaming).
 - **Engineers and researchers:** we are [hiring](https://lucidcomputing.ai/careers).
